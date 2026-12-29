@@ -33,7 +33,7 @@ window.PROJECTS = [
      {image:'assets/previews/path-skills.webp', title:'Understand your skill gaps', caption:'Review existing abilities and the skills needed for a target role.'}
    ] },
  { id:'framelab', name:'FrameLab', category:'Networking / systems tooling', filters:['networking'], status:'Live application', release:true,
-   repo:'https://github.com/codepool1437/wifi-frame-analyzer', live:'https://framelab-jaydip.vercel.app/', liveLabel:'Open analyzer', preview:'assets/previews/framelab.webp', previewLabel:'Analyzer preview',
+   repo:'https://github.com/codepool1437/FrameLab', live:'https://framelab-jaydip.vercel.app/', liveLabel:'Open analyzer', preview:'assets/previews/framelab.webp', previewLabel:'Analyzer preview',
    stack:['Python','Scapy','JavaScript','802.11','pytest'],
    summary:'Inspect Wi-Fi captures, trace handshake failures and connect automated checks to the packet-level evidence.',
    highlights:['PCAP / PCAPNG import','Eight automated protocol checks','Browser-side parsing'],
